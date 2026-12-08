@@ -90,11 +90,11 @@ label {
     padding-bottom: 2rem;
     box-shadow: 0 5px 5px rgba(0, 0, 0, 0.15);
     width: 100%;
-    padding-right: calc(100% - 270px);
+    padding-right: 100%;
 }
 
 .form-section {
-    margin-top: 7%;
+    margin-top: 10%;
 }
 
 .form-group {
